@@ -1,3 +1,4 @@
+```
 {
 	"detect_indentation": false,
 	"enable_tab_scrolling": false,
@@ -15,3 +16,4 @@
 	"trim_automatic_white_space_on_save": true,
 	"word_wrap": false
 }
+```
