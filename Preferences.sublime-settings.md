@@ -1,3 +1,4 @@
+```
 // Place your settings in the file "Packages/User/Preferences.sublime-settings",
 // which overrides the settings in here.
 //
@@ -402,3 +403,4 @@
     // a restart may be required if the package contains plugins.
     "ignored_packages": ["Vintage"]
 }
+```
