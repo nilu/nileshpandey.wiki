@@ -1,11 +1,12 @@
-Install Elastic Beanstalk CLI following this.
+1. Install Elastic Beanstalk CLI following [this](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install-osx.html).
 
-Go to project root directory and run eb init
+2. Go to project root directory and run `eb init`
 
-Select an existing EB environment to push to. Do NOT use CodeCommittm
+3. Select an existing EB environment to push to. Do **NOT** use CodeCommit<sup>tm</sup>
 
-To deploy, use command eb deploy
+4. To deploy, use command `eb deploy`
 
-To ssh to instance, use command eb ssh
+5. To ssh to instance, use command `eb ssh`
 
-Log files are located at /var/log/
+6. Log files are located at `/var/log/`
+
